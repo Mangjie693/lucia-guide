@@ -5,7 +5,67 @@ window.LUCIA_DATA = {
     "workshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835258952",
     "videoUrl": "https://b23.tv/ySlNzqD",
     "releaseDate": "2026-11-07",
-    "updates": []
+    "updates": [
+      {
+        "date": "2026-11-23",
+        "title": "SAN 系统、新感染值图标与技能优化",
+        "sections": [
+          {
+            "title": "一、SAN 系统新增设定",
+            "groups": [
+              {
+                "title": "1. SAN 基础属性",
+                "items": [
+                  "SAN 上限修改为 150。"
+                ]
+              },
+              {
+                "title": "2. SAN 消耗机制",
+                "items": [
+                  "露西亚受到任意一个投影的实际效果时，开始持续消耗 SAN。",
+                  "每秒消耗 0.2 SAN。",
+                  "同时受到多个投影效果时，消耗不叠加。",
+                  "仅处于投影范围内、但没有实际受到投影效果时，不消耗 SAN。"
+                ]
+              },
+              {
+                "title": "3. SAN 变化免疫机制",
+                "items": [
+                  "保留原版 Mod 的 SAN 免疫设定。",
+                  "免疫常规 SAN 降低。",
+                  "免疫常规 SAN 恢复。",
+                  "食物提供的 SAN 增益和损失均无效。",
+                  "环境、怪物光环等常规 SAN 变化均无效。"
+                ]
+              },
+              {
+                "title": "4. SAN 恢复机制",
+                "items": [
+                  "唯一恢复途径为休眠舱深度休眠，恢复速度为 2 SAN/s。",
+                  "普通休眠不恢复 SAN。",
+                  "休眠舱耐久改为按时间计算，最大耐久为 750 秒。"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "二、新增感染值图标表现",
+            "image": {
+              "src": "assets/infection-redtide-preview.png",
+              "alt": "新版感染值图标，左侧为放大预览，右侧为约 96 像素的 HUD 预览。",
+              "caption": "新版感染值图标的放大预览与 HUD 尺寸预览。"
+            }
+          },
+          {
+            "title": "三、优化誓焰、逆冕技能",
+            "items": [
+              "誓焰、逆冕释放技能且命中后，触发未冷却的超算空间。",
+              "辉光刻印和冰魄只有在技能命中时才消耗，未命中任何目标时不消耗。"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "forms": [
     {

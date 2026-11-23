@@ -267,7 +267,8 @@ function renderUpdates() {
   records.sort((a, b) => b.date.localeCompare(a.date));
   const container = document.querySelector("#update-list");
   container.innerHTML = records.length ? records.map(record => `
-    <article class="timeline-entry"><time datetime="${escapeHtml(record.date)}">${escapeHtml(record.date)}</time><h3>${escapeHtml(record.title)}</h3><ul>${record.changes.map(change => `<li>${escapeHtml(change)}</li>`).join("")}</ul></article>`).join("") : `
+    <article class="timeline-entry" id="update-${escapeHtml(record.date)}"><time datetime="${escapeHtml(record.date)}">${escapeHtml(record.date)}</time><h3>${escapeHtml(record.title)}</h3>${(record.sections || []).map(section => `
+      <section class="update-section"><h4>${escapeHtml(section.title)}</h4>${(section.groups || []).map(group => `<h5>${escapeHtml(group.title)}</h5><ul>${group.items.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`).join("")}${section.items ? `<ul>${section.items.map(item => `<li>${escapeHtml(item)}</li>`).join("")}</ul>` : ""}${section.image ? `<figure><img src="${escapeHtml(section.image.src)}" alt="${escapeHtml(section.image.alt)}" loading="lazy"><figcaption>${escapeHtml(section.image.caption)}</figcaption></figure>` : ""}</section>`).join("")}${record.changes && record.changes.length ? `<ul>${record.changes.map(change => `<li>${escapeHtml(change)}</li>`).join("")}</ul>` : ""}</article>`).join("") : `
     <article class="timeline-entry"><span class="timeline-label">从首发起记</span><h3>从第一次见面开始</h3><p>首次发布的日期会成为这份记录的起点。此后的内容新增、玩法调整与问题修复，都将在这里按时间留下记录。</p></article>`;
   const template = "【露西亚 Mod 体验反馈】\n发生日期\n当前机体\n相关技能\n问题表现\n操作步骤\n使用的其他模组\n截图或报错信息\n";
   document.querySelector("#copy-feedback").addEventListener("click", async () => {

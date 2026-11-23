@@ -227,6 +227,14 @@ kbd { font: 11px var(--sans); border: 1px solid var(--line); padding: 4px 7px; b
 .timeline-entry time, .timeline-label { font-size: 11px; color: var(--red); letter-spacing: .08em; }
 .timeline-entry h3 { font: 24px var(--serif); margin-top: 17px; }
 .timeline-entry p, .timeline-entry li { font-size: 13px; color: var(--muted); line-height: 2; }
+.update-section { margin: 28px 0; }
+.update-section h4 { font: 22px var(--serif); margin: 0 0 16px; }
+.update-section h5 { font: 600 16px var(--sans); margin: 20px 0 8px; }
+.update-section li { font-size: 16px; }
+.update-section ul { padding-left: 22px; }
+.update-section figure { margin: 16px 0; }
+.update-section img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.update-section figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
 .feedback-panel { padding: 30px; border: 1px solid var(--line); align-self: start; background: #f8f3e866; }
 .feedback-panel h2 { font-size: 28px; }
 .feedback-panel p { color: var(--muted); font-size: 12px; }
