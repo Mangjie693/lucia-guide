@@ -7,7 +7,102 @@ window.LUCIA_DATA = {
     "releaseDate": "2026-11-07",
     "updates": [
       {
-        "date": "2026-11-23",
+        "date": "2026-11-28",
+        "title": "烹饪、太刀制作、卸载返还与誓焰火焰调整",
+        "sections": [
+          {
+            "title": "一、烹饪失败概率",
+            "items": [
+              "未学习厨艺技能时为20%，厨艺精通Ⅰ为10%，厨艺精通Ⅱ及以上为0%。厨艺精通Ⅲ恢复正常料理正回复效率的效果保留。"
+            ]
+          },
+          {
+            "title": "二、恢复太刀制作配方",
+            "items": [
+              "材料为猪皮×2、绳子×2、齿轮×6，无需科技，仅露西亚可制作。",
+              "可用于太刀丢失后的补做；太刀仍可用齿轮维修，不增加丢失判定或召回机制。"
+            ]
+          },
+          {
+            "title": "三、卸载返还珍贵材料",
+            "items": [
+              "誓焰卸载返还1个未充电的火花柜。",
+              "鸦羽卸载返还1个开裂的珍珠。",
+              "逆冕卸载返还1个未附身的暗影心房。",
+              "囚影卸载返还1个守护者之角。",
+              "机体退回前一级；其余改造材料不返还。"
+            ]
+          },
+          {
+            "title": "四、誓焰火焰保护掉落物",
+            "items": [
+              "保留目标身上的燃烧效果，掉落物不会因这次燃烧继续阴燃烧毁。肉类仍遵循原版烤熟规则。"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "title": "七机体技能扩展与战斗优化",
+        "sections": [
+          {
+            "title": "红莲：双刀",
+            "items": [
+              "手持太刀，按住右键预览、松开开启双刀，持续8秒，结束后冷却30秒。",
+              "每刀34点基础普通伤害，两刀共68点；一轮攻击只消耗一次太刀耐久。"
+            ]
+          },
+          {
+            "title": "黎明：雷域",
+            "items": [
+              "非雷域状态下，每次成功触发闪电积累1点储能，上限10。储能满后右键开启雷域，领域跟随角色，半径2格地皮。",
+              "雷域内召唤闪电概率75%，每次30点基础普通伤害，附带半径2.75世界单位的小范围伤害。每次成功触发闪电统一扣2点储能，命中多个目标不额外扣除。",
+              "储能耗尽时关闭。领域不随时间衰减，普通受击不会提前中断。"
+            ]
+          },
+          {
+            "title": "鸦羽：极寒领域",
+            "items": [
+              "手持太刀且身上携带冰魔杖时，可右键敌人快捷释放；也可以直接手持冰魔杖攻击。",
+              "以主目标为中心，半径2格地皮内施加99层冰冻，每次消耗冰魔杖5%总耐久。",
+              "太刀攻击冰冻目标时，普通伤害翻倍，位面伤害仍为10，必然触发旋风；无其他修正时伤害为68×2＋10＝146。"
+            ]
+          },
+          {
+            "title": "深渊：快意波动",
+            "items": [
+              "基础普通伤害59.5。滚动统计最近5秒内太刀实际造成的普通与位面伤害，初始阈值700，多个目标合并计算。",
+              "达到阈值后移速提高20%，攻速提升至原版的1.5倍，持续5秒；强化期间不重复累计、不刷新持续时间。",
+              "每次触发后，下次阈值增加50；首次触发后每120秒降低50，最低700，后续触发不推迟回落周期。阈值和剩余回落时间随存档保存，切换机体不重置。"
+            ]
+          },
+          {
+            "title": "囚影：无妄架势",
+            "items": [
+              "基础普通伤害60。长按右键原地蓄力，期间额外减免50%普通伤害，并增加5点位面防御，普通受击不会打断。",
+              "蓄力不足3秒松开时不攻击；蓄满后松开，沿鼠标方向释放长6格地皮、宽2世界单位的穿透大剑气，无冷却、无额外耐久消耗。",
+              "无其他修正时大剑气造成60×1.5×2＋10＝190点伤害。释放动作期间继续保留架势减伤和霸体，计时显示在照明下方。"
+            ]
+          },
+          {
+            "title": "誓焰、逆冕与升格线普攻",
+            "items": [
+              "学习超算空间后，誓焰飞天斩、逆冕居合斩实际命中时，可触发尚未冷却的超算空间；不重置或绕过冷却。",
+              "逆冕基础普通伤害调整为76.5；居合冲向鼠标落点，沿整条冲刺路径造成伤害。",
+              "升格线三个机体普攻改为挥刀释放剑气，攻击距离与原版三尾猫鞭一致。"
+            ]
+          },
+          {
+            "title": "战斗与界面修复",
+            "items": [
+              "修复部分生物无法被太刀正常选中或攻击的问题，优化双刀攻击节奏。",
+              "黎明预览以角色为中心；鸦羽预览跟随鼠标；方向箭头保持固定长度。优化右侧状态文字、架势计时与悬停说明的排版。"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-11-20",
         "title": "SAN 系统、新感染值图标与技能优化",
         "sections": [
           {
@@ -50,11 +145,9 @@ window.LUCIA_DATA = {
           },
           {
             "title": "二、新增感染值图标表现",
-            "image": {
-              "src": "assets/infection-redtide-preview.png",
-              "alt": "新版感染值图标，左侧为放大预览，右侧为约 96 像素的 HUD 预览。",
-              "caption": "新版感染值图标的放大预览与 HUD 尺寸预览。"
-            }
+            "items": [
+              "更新感染值图标表现。"
+            ]
           },
           {
             "title": "三、优化誓焰、逆冕技能",
@@ -104,7 +197,7 @@ window.LUCIA_DATA = {
       "planar": 0,
       "key": "abyss",
       "attack_speed": 1.2,
-      "damage": 68,
+      "damage": 59.5,
       "name": "深渊",
       "build": "lucia_abyss",
       "id": 5
@@ -113,7 +206,7 @@ window.LUCIA_DATA = {
       "planar": 10,
       "key": "shadow",
       "electric": 1.5,
-      "damage": 68,
+      "damage": 60,
       "name": "囚影",
       "build": "lucia_shadow",
       "id": 6
@@ -121,7 +214,7 @@ window.LUCIA_DATA = {
     {
       "planar": 20,
       "key": "crimsonweave",
-      "damage": 85,
+      "damage": 76.5,
       "name": "逆冕",
       "build": "lucia_crimsonweave",
       "id": 7
@@ -170,7 +263,7 @@ window.LUCIA_DATA = {
       "next": "cooking2",
       "group": "cooking",
       "name": "厨艺精通Ⅰ",
-      "desc": "锅中正常料理变成潮湿黏糊的概率从10%降至5%。"
+      "desc": "锅中正常料理变成潮湿黏糊的概率从20%降至10%。"
     },
     {
       "y": 115,
@@ -195,7 +288,7 @@ window.LUCIA_DATA = {
       "key": "hibernation",
       "group": "cooking",
       "name": "深度休眠",
-      "desc": "解锁“休眠舱”配方。使用休眠舱休眠时，不消耗饥饿，每秒回血0.5、净化感染0.5。"
+      "desc": "解锁“休眠舱”配方，累计可休眠750秒。舱内不消耗饥饿，每秒回血0.5、净化感染0.5、恢复2点理智。"
     },
     {
       "y": 165,
@@ -283,7 +376,7 @@ window.LUCIA_DATA = {
       "next": "support_unit",
       "group": "resonance",
       "name": "超算空间",
-      "desc": "受击前0.5秒内走出攻击范围时触发超算空间，持续2秒，冷却20秒"
+      "desc": "受击前0.5秒内走出攻击范围，或飞天斩、居合斩命中并造成伤害时触发。持续2秒，冷却20秒。"
     },
     {
       "y": 65,
@@ -296,14 +389,6 @@ window.LUCIA_DATA = {
   ],
   "maxPoints": 15,
   "items": [
-    {
-      "key": "lucia_katana",
-      "name": "太刀",
-      "ingredients": [],
-      "tech": "出生自带",
-      "skill": null,
-      "owner": "lucia"
-    },
     {
       "key": "lucia_core_dawn",
       "name": "一级灰鸦核心",
@@ -343,23 +428,23 @@ window.LUCIA_DATA = {
       "owner": "lucia"
     },
     {
-      "key": "lucia_hibernation_pod",
-      "name": "休眠仓",
+      "key": "lucia_core_oathflame",
+      "name": "三级灰鸦核心",
       "ingredients": [
         {
-          "key": "boards",
-          "name": "木板",
-          "amount": 4
+          "key": "security_pulse_cage_full",
+          "name": "火花柜",
+          "amount": 1
         },
         {
-          "key": "thulecite",
-          "name": "铥矿",
-          "amount": 4
+          "key": "dragon_scales",
+          "name": "龙鳞",
+          "amount": 2
         }
       ],
       "tech": "无额外科技要求",
-      "skill": "lucia_hibernation",
-      "owner": "lucia"
+      "skill": null,
+      "owner": "lucia_form_3"
     },
     {
       "key": "lucia_core_shadow",
@@ -514,6 +599,30 @@ window.LUCIA_DATA = {
       "owner": "lucia_form_6"
     },
     {
+      "key": "lucia_katana",
+      "name": "太刀",
+      "ingredients": [
+        {
+          "key": "pigskin",
+          "name": "猪皮",
+          "amount": 2
+        },
+        {
+          "key": "rope",
+          "name": "绳索",
+          "amount": 2
+        },
+        {
+          "key": "gears",
+          "name": "齿轮",
+          "amount": 6
+        }
+      ],
+      "tech": "无额外科技要求",
+      "skill": null,
+      "owner": "lucia"
+    },
+    {
       "key": "lucia_lee_item",
       "name": "里的投影",
       "ingredients": [
@@ -624,57 +733,84 @@ window.LUCIA_DATA = {
       "owner": "lucia"
     },
     {
-      "key": "lucia_core_oathflame",
-      "name": "三级灰鸦核心",
+      "key": "lucia_hibernation_pod",
+      "name": "休眠仓",
       "ingredients": [
         {
-          "key": "security_pulse_cage_full",
-          "name": "火花柜",
-          "amount": 1
+          "key": "boards",
+          "name": "木板",
+          "amount": 4
         },
         {
-          "key": "dragon_scales",
-          "name": "龙鳞",
-          "amount": 2
+          "key": "thulecite",
+          "name": "铥矿",
+          "amount": 4
         }
       ],
       "tech": "无额外科技要求",
-      "skill": null,
-      "owner": "lucia_form_3"
+      "skill": "lucia_hibernation",
+      "owner": "lucia"
     }
   ],
   "constants": {
+    "STANCE_CHARGE": 3,
+    "THUNDER_DAMAGE": 30,
     "LUNGE_DAMAGE": 105,
     "REST_HUNGER_MULT": 0.25,
+    "SWORD_WAVE_LENGTH": 24,
     "LEAP_RADIUS": 3,
-    "SANITY": 100,
+    "SANITY": 150,
     "HUNGER": 100,
+    "POD_DURABILITY_SECONDS": 750,
+    "SURGE_SPEED": 1.2,
     "REST_CLEANSE_PER_SECOND": 0.25,
+    "POD_SANITY_RECOVERY": 2,
+    "SURGE_DURATION": 5,
+    "LIGHT_FUEL_SECONDS": 480,
+    "SWORD_WAVE_WIDTH": 2,
     "ICE_BONUS_PER_STACK": 0.01,
+    "STANCE_PLANAR_DEFENSE": 5,
     "LUNGE_COLDNESS": 99,
     "ICE_MAX": 20,
     "GEAR_REPAIR_FRACTION": 0.34,
+    "SURGE_ATTACK_SPEED": 1.5,
+    "SURGE_THRESHOLD_DECAY": 120,
     "TORNADO_INTERVAL": 0.16666666666666666,
+    "SURGE_THRESHOLD_STEP": 50,
+    "PROJECTION_SANITY_COST": 0.2,
+    "SURGE_THRESHOLD": 700,
+    "THUNDER_CAPACITY": 10,
     "TORNADO_HIT_DAMAGE": 7,
     "KATANA_USES": 200,
+    "DUAL_COOLDOWN": 30,
+    "FROST_STAFF_COST": 0.05,
+    "FROST_COLDNESS": 99,
     "KATANA_DAMAGE": 34,
+    "PROJECTION_RADIUS_TILES": 10,
+    "MARK_HITS": 10,
     "INFECTION_PER_MAX_HEALTH": 40,
+    "LEAP_DAMAGE": 525,
+    "LIGHT_REFUEL_SECONDS": 90,
     "CHARACTER_ART_SCALE": 1.2,
+    "THUNDER_COST": 2,
+    "SURGE_WINDOW": 5,
     "TORNADO_HITS": 6,
+    "DUAL_DAMAGE": 34,
+    "HUNGER_MULT": 0.5,
     "HEALTH": 150,
     "LUNGE_DISTANCE": 6.5,
     "PROJECTION_CLEANSE_PER_SECOND": 0.5,
-    "LIGHT_REFUEL_SECONDS": 90,
-    "LIGHT_FUEL_SECONDS": 480,
+    "THUNDER_RADIUS": 8,
+    "SWORD_WAVE_SPEED": 40,
     "SKILL_COOLDOWN": 4,
     "LIGHT_RADIUS": 2,
     "INFECTION_MAX": 100,
-    "PROJECTION_RADIUS_TILES": 10,
+    "FROST_RADIUS": 8,
     "TORNADO_RADIUS": 2,
     "LEAP_MARK_PLANAR": 525,
-    "HUNGER_MULT": 0.5,
-    "MARK_HITS": 10,
-    "LEAP_DAMAGE": 525,
+    "DUAL_DURATION": 8,
+    "THUNDER_SPLASH_RADIUS": 2.75,
+    "THUNDER_CHANCE": 0.75,
     "TORNADO_CHANCE": 0.5
   },
   "infectionCurve": [
